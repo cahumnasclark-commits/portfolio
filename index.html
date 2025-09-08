@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Clark M. Cahumnas — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #fff;
+      color: #222;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 8%;
+      background: #fff;
+      box-shadow: 0 2px 6px rgba(0,0,0,.05);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    header h1 { font-size: 1.2rem; font-weight: 700; }
+    nav ul {
+      display: flex;
+      gap: 1.5rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    nav a {
+      text-decoration: none;
+      font-weight: 500;
+      color: #333;
+    }
+    nav a:hover { color: #6c63ff; }
+
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 4rem 8%;
+      flex-wrap: wrap;
+    }
+    .hero-text {
+      max-width: 500px;
+    }
+    .hero-text h2 { font-size: 2.2rem; margin: 0; }
+    .hero-text h2 span { color: #ff7b00; }
+    .hero-text p { margin: 1rem 0; font-size: 1.1rem; color: #444; }
+    .btn {
+      display: inline-block;
+      background: #6c63ff;
+      color: #fff;
+      padding: .7rem 1.2rem;
+      border-radius: 30px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .btn:hover { background: #574bd8; }
+
+    .socials {
+      display: flex;
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+    .socials a {
+      width: 40px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background: #f5f5f5;
+      color: #333;
+      font-size: 1.2rem;
+      transition: 0.3s;
+    }
+    .socials a:hover { background: #6c63ff; color: #fff; }
+
+    .hero-img {
+      width: 260px;
+      height: 260px;
+      border-radius: 50%;
+      background: #ffcc00;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      margin-top: 2rem;
+    }
+    .hero-img img {
+      width: 90%;
+      height: auto;
+    }
+
+    section { padding: 3rem 8%; }
+    footer { text-align: center; padding: 2rem; background: #fafafa; color: #666; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Clark</h1>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Hi There,<br> I'm <span>Clark Cahumnas</span></h2>
+      <p>I am a cool person, well-educated, hardworking, and I love learning new things.</p>
+      <a href="#about" class="btn">About Me</a>
+      <div class="socials">
+        <a href="https://www.facebook.com/cahumnaskimboy" target="_blank"><i class="ri-facebook-fill"></i></a>
+        <a href="https://www.instagram.com/juzi_rizzzal/" target="_blank"><i class="ri-instagram-line"></i></a>
+        <a href="mailto:cahumnasclark2007@gmail.com"><i class="ri-mail-fill"></i></a>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="https://cdn-icons-png.flaticon.com/512/921/921071.png" alt="Avatar placeholder">
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I'm passionate about learning and improving my skills. I enjoy creating, exploring, and pushing myself to grow every day. This portfolio is my first step in showcasing who I am.</p>
+  </section>
+
+  <footer>
+    <p>© <span id="y"></span> Clark M. Cahumnas</p>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
